@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💔 10 Mga Reaksyong Kimikal ng Sakit sa Puso 💔</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            min-height: 100vh;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .reactions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .reaction-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+        }
+
+        .reaction-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            margin-bottom: 15px;
+        }
+
+        .reaction-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .reaction-description {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .play-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .play-button:hover {
+            background: #ff5252;
+            transform: scale(1.1);
+        }
+
+        .summary-section {
+            margin-top: 60px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .summary-title {
+            font-size: 2rem;
+            color: #ff6b6b;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .summary-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .summary-item {
+            background: #f8f9fa;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .summary-item:hover {
+            background: #ff6b6b;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .reactions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💔 10 Mga Reaksyong Kimikal ng Sakit sa Puso 💔</h1>
+            <p class="subtitle"> lumayo nang mabilis sa pamamagitan ng pag-unawa sa mga pagbabago ng emosyon na ito</p>
+        </header>
+
+        <div class="reactions-grid">
+            <!-- Reaksiyon 1 -->
+            <div class="reaction-card" data-reaction="1">
+                <div class="reaction-number">1️⃣</div>
+                <div class="reaction-title">Pagtanggi: Ang Unang Katalista</div>
+                <div class="reaction-description">Pagtanggi sa katotohanan ay nagdudulot ng panloob na kontrahan. Tulad ng paghalo ng langis at tubig, ang iyong isip ay tumutol sa katotohanan.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 2 -->
+            <div class="reaction-card" data-reaction="2">
+                <div class="reaction-number">2️⃣</div>
+                <div class="reaction-title">Galit: Panahon ng Kombusyon</div>
+                <div class="reaction-description">Ang galit ay sumisiklab tulad ng isang kombusyong reaksyon. Ang init ng frustrasyon ay maaaring masunog o magpakalma sa iyong perspektiba.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 3 -->
+            <div class="reaction-card" data-reaction="3">
+                <div class="reaction-number">3️⃣</div>
+                <div class="reaction-title">Paghahabol: Di-matibay na mga Kompound</div>
+                <div class="reaction-description">Paggawa ng mga kasunduan sa iyong sarili o iba ay nagbibigay ng pansamantalang solusyon na sa huli ay maglalaho sa ilalim ng presyon ng emosyon.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 4 -->
+            <div class="reaction-card" data-reaction="4">
+                <div class="reaction-number">4️⃣</div>
+                <div class="reaction-title">Depresyon: Panahon ng Sedimentasyon</div>
+                <div class="reaction-description">Mga malalim na emosyon ay nananatiling tulad ng sedimento sa ilalim. Hayaan silang manatili para makapag-filter ng mga toxin.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 5 -->
+            <div class="reaction-card" data-reaction="5">
+                <div class="reaction-number">5️⃣</div>
+                <div class="reaction-title">Pagtanggap: Neutralisasyon</div>
+                <div class="reaction-description">Ang acidic na sakit ay nakakatugon sa alkaline na pagpapagaling. Kapag balanse, iyong emosyonal na ekwasyon ay magiging matatag na kompound na tinatawag na kapayapaan.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 6 -->
+            <div class="reaction-card" data-reaction="6">
+                <div class="reaction-number">6️⃣</div>
+                <div class="reaction-title">Pagkakatuklas sa Sarili: Paghihiwalay ng mga Elemento</div>
+                <div class="reaction-description">Pag-alis ng panlabas na impluwensya ay nagpapakita ng tunay na istruktura ng iyong atom. Hanapin kung ano ang gumagawa sayo na natatangi.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 7 -->
+            <div class="reaction-card" data-reaction="7">
+                <div class="reaction-number">7️⃣</div>
+                <div class="reaction-title">Pagbuo Muli: Molekular na Rekonsitraksyon</div>
+                <div class="reaction-description">Pagbubuwal ng lumang istruktura ay nagpapahintulot sa pagbuo ng mas matatag na mga bond. Ibalik ang iyong emosyonal na arkitektura.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 8 -->
+            <div class="reaction-card" data-reaction="8">
+                <div class="reaction-number">8️⃣</div>
+                <div class="reaction-title">Pagpapatawad: Aktibasyon ng Positibong Katalista</div>
+                <div class="reaction-description">Pagpalabas ng galit ay nag-unlock ng positibong enerhiyang daloy. Ang pagpapatawad ay hindi nagbibigay ng pahintulot, ito'y nagpapalaya.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 9 -->
+            <div class="reaction-card" data-reaction="9">
+                <div class="reaction-number">9️⃣</div>
+                <div class="reaction-title">Bagong Simula: Reaksyong Pangkat</div>
+                <div class="reaction-description">Isang positibong pagpipilian ay nagtrigger ng isa pang bagay. Maliit na aksyon ay nagdudulot ng eksponensyal na paglaki patungo sa mas masayang kinabukasan.</div>
+                <div class="play-button">▶️</div>
+            </div>
+
+            <!-- Reaksiyon 10 -->
+            <div class="reaction-card" data-reaction="10">
+                <div class="reaction-number">🔟</div>
+                <div class="reaction-title">Katatagan: Formasyon ng Noble Gas</div>
+                <div class="reaction-description">Tulad ng mga inert na gas, bumuo ng emosyonal na independiyente na nananatiling hindi nababago kahit sa ilalim ng panlabas na presyon.</div>
+                <div class="play-button">▶️</div>
+            </div>
+        </div>
+
+        <div class="summary-section">
+            <h2 class="summary-title">💫 Balikas at Mahahalagang Aral 💫</h2>
+            <div class="summary-items">
+                <div class="summary-item" data-summary="1">Ang sakit sa puso ay isang natural na kimikal na proseso</div>
+                <div class="summary-item" data-summary="2">Bawat yugto ay may mahalagang layunin</div>
+                <div class="summary-item" data-summary="3">Ang oras ay nag-aaksyon bilang unibersal na solvent</div>
+                <div class="summary-item" data-summary="4">Ang pag-aalaga sa sarili ay iyong personal na proteksyon</div>
+                <div class="summary-item" data-summary="5">Ikaw ay hindi ang reaksyon mismo, kundi ang tagapagmasid</div>
+                <div class="summary-item" data-summary="6">Ang tunay na lakas ay lumalago pagkatapos ng pagwasak</div>
+                <div class="summary-item" data-summary="7">Ang iyong likas na halaga ay hindi nagbabago base sa mga pagpipilian ng iba</div>
+                <div class="summary-item" data-summary="8">Lumayo ay hindi tungkol sa pagpapalit kundi sa pagbabawi ng iyong sarili</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Text-to-Speech functionality
+        const synth = window.speechSynthesis;
+
+        function speak(text, rate = 1, pitch = 1, volume = 1) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Randomize voice characteristics for variety
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                utterance.voice = voices[Math.floor(Math.random() * voices.length)];
+            }
+            
+            utterance.rate = rate;
+            utterance.pitch = pitch;
+            utterance.volume = volume;
+            
+            synth.speak(utterance);
+        }
+
+        // Reaction descriptions in Tagalog
+        const reactionTexts = {
+            1: "Ang pagtanggi ay ang unang katalista. Ang iyong isip ay tumutol sa katotohanan, tulad ng paghalo ng langis at tubig na tumutol sa paghalo.",
+            2: "Ang galit ay sumisiklab tulad ng isang kombusyong reaksyon. Ang init ng frustrasyon ay maaaring masunog o magpakalma sa iyong perspektiba.",
+            3: "Ang paghahabol ay nagbibigay ng di-matibay na mga kompound. Ang mga kasunduan ay nagbibigay ng pansamantalang solusyon na sa huli ay maglalaho sa ilalim ng emosyonal na presyon.",
+            4: "Ang depresyon ay panahon ng sedimentasyon. Ang mga malalim na emosyon ay nananatiling tulad ng sedimento, na nagpapahintulot sa iyo na mag-filter ng mga toxin.",
+            5: "Ang pagtanggap ay nagreresulta sa neutralisasyon. Ang acidic na sakit ay nakakatugon sa alkaline na pagpapagaling, na nagdadala sa iyong emosyonal na ekwasyon sa isang matatag na kompound na tinatawag na kapayapaan.",
+            6: "Ang pagkakatuklas sa sarili ay nagpapahiwatig ng paghihiwalay ng mga elemento. Ang pag-alis ng panlabas na impluwensya ay nagpapakita ng tunay na istruktura ng iyong atom.",
+            7: "Ang pagbuo muli ay nagsasagawa ng molekular na rekonsitraksyon. Ang pagbubuwal ng lumang istruktura ay nagpapahintulot sa pagbuo ng mas matatag na mga bond.",
+            8: "Ang pagpapatawad ay nagpapalitaw ng positibong katalista. Ang pagpalabas ng galit ay nag-unlock ng positibong enerhiyang daloy.",
+            9: "Ang bagong simula ay nagtrigger ng reaksyong pangkat. Ang isang positibong pagpipilian ay nagdudulot ng eksponensyal na paglaki patungo sa mas masayang kinabukasan.",
+            10: "Ang katatagan ay nagreresulta sa formasyon ng noble gas. Tulad ng mga inert na gas, bumuo ka ng emosyonal na independiyente na nananatiling hindi nababago kahit sa ilalim ng panlabas na presyon."
+        };
+
+        // Summary texts in Tagalog
+        const summaryTexts = {
+            1: "Alalahanin mo, ang sakit sa puso ay sumusunod sa isang madulas na kimikal na proseso. Ang pag-unawa sa siyensya ay nakakatulong na ma-demistify ang sakit at bigyan ka ng kontrol sa reaksyon.",
+            2: "Bawat yugto ay may mahalagang layunin sa iyong emosyonal na transformasyon. Huwag kang magmadali sa anuman na yugto - lahat ay kinakailangan para sa kumpletong pagpapagaling.",
+            3: "Ang oras ay nag-aaksyon bilang unibersal na solvent, na gradwal na dinudurog ang intensidad ng iyong mga emosyon hanggang sa lumitaw ang kalinawan sa ilalim ng solusyon.",
+            4: "Isipin mong ang pag-aalaga sa sarili ay iyong personal na proteksyon. Katulad ng mga tekniko sa laboratoryo na nagsusuot ng mga glove at goggles, kailangan mo ng mga hangganan at pag-aalaga upang magheal nang ligtas.",
+            5: "Ikaw ay hindi ang mismong reaksyon, kundi ang tagapagmasid. Ang pagbabago ng perspektiba ay nagbibigay sa iyo ng kapangyarihan kung paano ka tutugon sa mga pagbabago ng emosyon.",
+            6: "Ang tunay na lakas ay lumalago pagkatapos ng pagwasak. Tulad ng isang kagubatan na muling nagbubuhay matapos ang sunog, ang iyong pinakamagandang paglago ay dumating mula sa mga mahirap na karanasan.",
+            7: "Ang iyong likas na halaga ay hindi nagbabago batay sa mga pagpipilian ng iba. Ikaw ay nananatiling mahalaga kahit sino ang pumili na umalis.",
+            8: "Lumayo ay hindi tungkol sa pagpapalit kundi sa pagbabawi ng iyong sarili. Ang pag-alis ay hindi pagpapalit kundi pagbabawi ng iyong sarili."
+        };
+
+        // Add click event listeners to reaction cards
+        document.querySelectorAll('.reaction-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const reactionNum = card.dataset.reaction;
+                const text = reactionTexts[reactionNum];
+                
+                // Visual feedback
+                card.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    card.style.transform = '';
+                }, 150);
+                
+                speak(text, 0.9 + Math.random() * 0.2, 0.8 + Math.random() * 0.4, 0.7 + Math.random() * 0.3);
+            });
+        });
+
+        // Add click event listeners to summary items
+        document.querySelectorAll('.summary-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const summaryKey = item.dataset.summary;
+                const text = summaryTexts[summaryKey];
+                
+                // Visual feedback
+                item.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    item.style.transform = '';
+                }, 150);
+                
+                speak(text, 0.9 + Math.random() * 0.2, 0.8 + Math.random() * 0.4, 0.7 + Math.random() * 0.3);
+            });
+        });
+
+        // Initialize voices
+        window.addEventListener('load', () => {
+            synth.onvoiceschanged = () => {
+                console.log("Mga boses na naload na matagumpay");
+            };
+        });
+    </script>
+</body>
+</html>
